@@ -1,0 +1,41 @@
+{
+  "project": {
+    "name": "llama-benchmark-suite",
+    "version": "4.0"
+  },
+
+  "llama": {
+    "server": "D:/work/llamacpp/llama.cpp/llama-server.exe",
+    "model": "D:/work/llamacpp/models/qwen/qwen2.5-coder-14b-instruct-q4_k_m.gguf",
+    "host": "127.0.0.1",
+    "port": 8080
+  },
+
+  "benchmark": {
+    "prompt": "Write a C++ implementation of a thread-safe LRU cache.",
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 256,
+    "stream": true
+  },
+
+  "grid": {
+    "ngl": [24, 28, 30, 32],
+    "threads": [8, 10, 12],
+    "context": [4096, 8192],
+    "batch": [256, 512],
+    "ubatch": [256, 512]
+  },
+
+  "server_args": {
+    "flash_attn": true,
+    "cache_type_k": "q8_0",
+    "cache_type_v": "q8_0"
+  },
+
+  "report": {
+    "save_json": true,
+    "save_csv": true,
+    "save_html": true
+  }
+}
