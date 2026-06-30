@@ -12,11 +12,19 @@
   },
 
   "benchmark": {
-    "prompt": "Write a C++ implementation of a thread-safe LRU cache.",
+    "prompt": "Write a Python function for binary search.",
     "temperature": 0,
     "top_p": 1,
     "max_tokens": 256,
     "stream": true
+  },
+
+  "space": {
+    "ngl": [28, 32],
+    "threads": [8, 10],
+    "context": [4096, 8192],
+    "batch": [256],
+    "ubatch": [256]
   },
 
   "grid": {

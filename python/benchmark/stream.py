@@ -56,7 +56,9 @@ class StreamingBenchmark:
                     if not line:
                         continue
 
-                    line = line.decode("utf-8")
+                    # Handle both str and bytes (httpx compatibility)
+                    if isinstance(line, bytes):
+                        line = line.decode("utf-8")
 
                     # SSE format
                     if "data:" not in line:

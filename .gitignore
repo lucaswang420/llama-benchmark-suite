@@ -1,0 +1,145 @@
+# Python virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE - VSCode
+.vscode/
+*.code-workspace
+
+# IDE - PyCharm
+.idea/
+*.iml
+*.iws
+.idea_modules/
+
+# IDE - Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# IDE - Vim
+*.swp
+*.swo
+*~
+
+# OS - Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# OS - macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# OS - Linux
+*~
+.directory
+
+# Project specific outputs
+reports/
+results/
+logs/
+history/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.cache
+*.bak
+
+# Large model files (if testing with local models)
+*.gguf
+*.bin
+*.safetensors
+
+# Server executables
+*.exe
+llama-server.exe
+llama-bench.exe
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Compiled files
+*.o
+*.obj
+*.dll
+*.dylib
+
+# Archives
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+
+# Node modules (if any JavaScript tools)
+node_modules/
+package-lock.json
+yarn.lock
+
+# profiling
+*.prof
+*.cprofile

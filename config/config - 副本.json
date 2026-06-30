@@ -1,5 +1,0 @@
-{
-  "llamaBench": "D:\\work\\llamacpp\\llama.cpp\\llama-bench.exe",
-  "model": "D:\\work\\llamacpp\\models\\qwen\\qwen2.5-coder-14b-instruct-q4_k_m.gguf",
-  "serverPath": "D:\\work\\llamacpp\\llama.cpp\\llama-server.exe"
-}
